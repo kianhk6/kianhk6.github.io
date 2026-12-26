@@ -66,23 +66,13 @@
 
   <h2>Publications</h2>
   <div class="pubrow">
-    <a class="teaser" href="https://kianhk6.github.io/IMLE-VLA/"><img src="imle_vla_teaser.png" alt="IMLE-VLA action head: one forward pass per action chunk at 55 Hz versus the ten-pass flow-matching head of π0.5 at 15 Hz, a 3.7x speed-up"></a>
+    <a class="teaser" href="https://rally-robot.github.io/"><img src="rally_teaser.png" alt="RALLY: Alice reads Bob's code policy and traces, finds its weaknesses and proposes new scenes as an adversary or new tasks as a cooperator; Bob repairs or extends the same policy"></a>
     <div>
-      <div class="title"><a href="https://kianhk6.github.io/IMLE-VLA/">IMLE-VLA: Fast Single-Step Action Generation for Vision-Language-Action Policies</a></div>
-      <div class="authors"><b>Kian Hosseinkhani</b>, Qinhe Peng, George Shramko, Mehran Aghabozorgi, Jianing Qian, Tristan Engst, Alireza Moazeni, Dinesh Jayaraman, Ke Li</div>
-      <div class="venue">IROS 2026</div>
-      <p>A single-step conditional generator trained with conditional IMLE replaces the iterative flow-matching action head of π<sub>0.5</sub>: 3.67x higher inference frequency (55 Hz vs. 15 Hz), up to 11x higher action throughput, the highest average success rate on LIBERO (98.0%), and 2.2x to 3.0x lower jerk on a real Franka Emika Panda.</p>
-      <div class="plinks"><a href="https://arxiv.org/abs/2609.10915">Paper</a><a href="https://kianhk6.github.io/IMLE-VLA/">Project page</a><a href="https://github.com/kianhk6/IMLE-VLA">Code</a></div>
-    </div>
-  </div>
-  <div class="pubrow">
-    <a class="teaser" href="https://openreview.net/forum?id=RpJDA7mgsg"><img src="deal_teaser.png" alt="DEAL aligns each new episode with the shortest success in the same scene and updates only productive steps of successes and wasted steps of failures; with one demonstration per task it reaches 97.6% on LIBERO, and it raises success over EgoVLA and SimpleVLA-RL"></a>
-    <div>
-      <div class="title"><a href="https://openreview.net/forum?id=RpJDA7mgsg">Dynamic Episode Alignment: Sample-Efficient Reinforcement Learning of Vision-Language-Action Models</a></div>
-      <div class="authors">Mehran Aghabozorgi, <b>Kian Hosseinkhani</b>, Haowen Yao, Luis Figueredo, Ke Li</div>
-      <div class="venue">ICLR 2027</div>
-      <p>DEAL aligns each new episode with the policy's shortest success in the same scene to find its productive and wasted steps, then updates only productive steps in successes and wasted steps in failures, with no extra scoring model. With PPO and a recurrent Gaussian action head it reaches 97.6% on LIBERO with one demonstration per task and 80.4% on RoboTwin 2.0 (SimpleVLA-RL: 96.9% and 66.4%), and policies trained in simulation transfer to a real Franka arm, raising mean success on three tasks from 13.3% to 63.3%.</p>
-      <div class="plinks"><a href="https://openreview.net/pdf?id=RpJDA7mgsg">Paper</a></div>
+      <div class="title"><a href="https://rally-robot.github.io/">Structuring Robotic Harnesses Through Adversarial and Collaborative Play</a></div>
+      <div class="authors">Hanjun Yoo*, Kelvin Li*, <b>Kian Hosseinkhani</b>*, Kaito Suzuki, Youngwoon Lee, Ke Li, Trevor Darrell, Roei Herzig</div>
+      <div class="venue">Under review, 2027</div>
+      <p>RALLY is a harness-agnostic framework that structures policy refinement as a two-player game: Alice reads the policy of an existing harness (Bob) and proposes environment variations or related tasks on which Bob refines it. With Alice as an adversary, RALLY raises zero-shot success for ASPIRE (+19.9%), RHO (+15.0%) and GaP (+13.7%) on LIBERO-Pro, LIBERO-Plus and LIBERO-MAX; simulation-refined policies succeed in 92.5% of real-robot trials on new tasks.</p>
+      <div class="plinks"><a href="https://arxiv.org/abs/2611.37676">Paper</a><a href="https://rally-robot.github.io/">Project page</a><a href="https://github.com/rally-robot/rally">Code</a></div>
     </div>
   </div>
   <div class="pubrow">
@@ -96,13 +86,23 @@
     </div>
   </div>
   <div class="pubrow">
-    <a class="teaser" href="https://rally-robot.github.io/"><img src="rally_teaser.png" alt="RALLY: Alice reads Bob's code policy and traces, finds its weaknesses and proposes new scenes as an adversary or new tasks as a cooperator; Bob repairs or extends the same policy"></a>
+    <a class="teaser" href="https://openreview.net/forum?id=RpJDA7mgsg"><img src="deal_teaser.png" alt="DEAL aligns each new episode with the shortest success in the same scene and updates only productive steps of successes and wasted steps of failures; with one demonstration per task it reaches 97.6% on LIBERO, and it raises success over EgoVLA and SimpleVLA-RL"></a>
     <div>
-      <div class="title"><a href="https://rally-robot.github.io/">Structuring Robotic Harnesses Through Adversarial and Collaborative Play</a></div>
-      <div class="authors">Hanjun Yoo*, Kelvin Li*, <b>Kian Hosseinkhani</b>*, Kaito Suzuki, Youngwoon Lee, Ke Li, Trevor Darrell, Roei Herzig</div>
-      <div class="venue">Under review, 2027</div>
-      <p>RALLY is a harness-agnostic framework that structures policy refinement as a two-player game: Alice reads the policy of an existing harness (Bob) and proposes environment variations or related tasks on which Bob refines it. With Alice as an adversary, RALLY raises zero-shot success for ASPIRE (+19.9%), RHO (+15.0%) and GaP (+13.7%) on LIBERO-Pro, LIBERO-Plus and LIBERO-MAX; simulation-refined policies succeed in 92.5% of real-robot trials on new tasks.</p>
-      <div class="plinks"><a href="https://arxiv.org/abs/2611.37676">Paper</a><a href="https://rally-robot.github.io/">Project page</a><a href="https://github.com/rally-robot/rally">Code</a></div>
+      <div class="title"><a href="https://openreview.net/forum?id=RpJDA7mgsg">Dynamic Episode Alignment: Sample-Efficient Reinforcement Learning of Vision-Language-Action Models</a></div>
+      <div class="authors">Mehran Aghabozorgi, <b>Kian Hosseinkhani</b>, Haowen Yao, Luis Figueredo, Ke Li</div>
+      <div class="venue">ICLR 2027</div>
+      <p>DEAL aligns each new episode with the policy's shortest success in the same scene to find its productive and wasted steps, then updates only productive steps in successes and wasted steps in failures, with no extra scoring model. With PPO and a recurrent Gaussian action head it reaches 97.6% on LIBERO with one demonstration per task and 80.4% on RoboTwin 2.0 (SimpleVLA-RL: 96.9% and 66.4%), and policies trained in simulation transfer to a real Franka arm, raising mean success on three tasks from 13.3% to 63.3%.</p>
+      <div class="plinks"><a href="https://openreview.net/pdf?id=RpJDA7mgsg">Paper</a></div>
+    </div>
+  </div>
+  <div class="pubrow">
+    <a class="teaser" href="https://kianhk6.github.io/IMLE-VLA/"><img src="imle_vla_teaser.png" alt="IMLE-VLA action head: one forward pass per action chunk at 55 Hz versus the ten-pass flow-matching head of π0.5 at 15 Hz, a 3.7x speed-up"></a>
+    <div>
+      <div class="title"><a href="https://kianhk6.github.io/IMLE-VLA/">IMLE-VLA: Fast Single-Step Action Generation for Vision-Language-Action Policies</a></div>
+      <div class="authors"><b>Kian Hosseinkhani</b>, Qinhe Peng, George Shramko, Mehran Aghabozorgi, Jianing Qian, Tristan Engst, Alireza Moazeni, Dinesh Jayaraman, Ke Li</div>
+      <div class="venue">IROS 2026</div>
+      <p>A single-step conditional generator trained with conditional IMLE replaces the iterative flow-matching action head of π<sub>0.5</sub>: 3.67x higher inference frequency (55 Hz vs. 15 Hz), up to 11x higher action throughput, the highest average success rate on LIBERO (98.0%), and 2.2x to 3.0x lower jerk on a real Franka Emika Panda.</p>
+      <div class="plinks"><a href="https://arxiv.org/abs/2609.10915">Paper</a><a href="https://kianhk6.github.io/IMLE-VLA/">Project page</a><a href="https://github.com/kianhk6/IMLE-VLA">Code</a></div>
     </div>
   </div>
 
